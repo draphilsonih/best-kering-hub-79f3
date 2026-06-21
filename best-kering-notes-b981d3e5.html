@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>开云 · 品牌站点侧记</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background-color: #f7f5f2;
+            color: #1e1e1e;
+            line-height: 1.7;
+        }
+
+        /* 深色头图 */
+        .hero {
+            background: #0b0c0e;
+            color: #e1ddd6;
+            padding: 6rem 2rem 4.5rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: '';
+            display: block;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #a3875c, transparent);
+            position: absolute;
+            bottom: 0;
+            left: 0;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 350;
+            letter-spacing: 0.04em;
+            color: #f0ece4;
+        }
+
+        .hero .sub {
+            margin-top: 1.2rem;
+            font-size: 1.1rem;
+            color: #b7ad9a;
+            max-width: 680px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 300;
+        }
+
+        /* 浅色正文区 */
+        .content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3.5rem 2rem 4rem;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 350;
+            border-left: 4px solid #a3875c;
+            padding-left: 1rem;
+            margin-bottom: 1.6rem;
+            color: #1f1d1a;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        .section p {
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            color: #2c2a27;
+        }
+
+        .highlight-link {
+            color: #a0764a;
+            text-decoration: none;
+            font-weight: 450;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .highlight-link:hover {
+            color: #7d5e39;
+            border-bottom: 1px solid #7d5e39;
+        }
+
+        .card-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 2.2rem;
+        }
+
+        .card-item {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 1.8rem 1.8rem 2rem;
+            flex: 1 1 240px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03), 0 1px 3px rgba(0,0,0,0.05);
+            transition: transform 0.1s ease;
+        }
+
+        .card-item h3 {
+            font-size: 1.2rem;
+            font-weight: 450;
+            margin-bottom: 0.6rem;
+            color: #24211d;
+            letter-spacing: 0.02em;
+        }
+
+        .card-item p {
+            font-size: 0.95rem;
+            color: #4b4742;
+            margin-bottom: 0;
+        }
+
+        .faq-note {
+            background: #ece8e0;
+            padding: 1.8rem 2rem;
+            border-radius: 20px;
+            margin-top: 2.8rem;
+        }
+
+        .faq-note p {
+            margin-bottom: 0.8rem;
+        }
+
+        .faq-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .faq-note strong {
+            color: #3b352d;
+        }
+
+        /* 页尾 */
+        .footer {
+            text-align: center;
+            padding: 3rem 2rem 3.5rem;
+            background: #e7e2d8;
+            color: #504b43;
+            border-top: 1px solid #d6cfc2;
+            font-size: 0.95rem;
+        }
+
+        .footer .foot-link {
+            color: #7d5e39;
+            text-decoration: none;
+            border-bottom: 1px dotted #7d5e39;
+        }
+
+        .footer .foot-link:hover {
+            border-bottom: 1px solid #3b2f22;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero {
+                padding: 4rem 1.2rem 3rem;
+            }
+            .content {
+                padding: 2.2rem 1.2rem 2.8rem;
+            }
+            .card-wrap {
+                flex-direction: column;
+                gap: 1.2rem;
+            }
+            .section-title {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 深色头图 -->
+    <div class="hero">
+        <h1>关于站点 · 开云</h1>
+        <div class="sub">
+            一份安静的背景笔记，记录一个品牌数字空间的由来与可信脉络。
+        </div>
+    </div>
+
+    <!-- 浅色正文区 -->
+    <div class="content">
+
+        <!-- 背景说明 -->
+        <div class="section">
+            <div class="section-title">从何处开始</div>
+            <p>
+                域名 best-kering.com 并非源自一时冲动。它源于对一个成熟品牌集团——通常被称为 <a href="https://best-kering.com" class="highlight-link">开云</a> ——的持续观察与信息梳理。这个站点本身没有商业动机，更像是一本公开的摘录笔记，试图把零散的事实、发展节点和品牌轮廓整理成连贯的叙述。
+            </p>
+            <p>
+                创立之初，设计者便决定不使用任何诱导性话术，也不承诺无法验证的结论。这里的所有内容都基于可查证的公开材料，并保持克制的口吻。站点的存在意义，仅在于为有兴趣了解这一企业生态的人提供一个入口式的聚合。
+            </p>
+        </div>
+
+        <!-- 三段自然介绍 + 卡片变化 -->
+        <div class="section">
+            <div class="section-title">三个侧写</div>
+            <p>
+                与其长篇累牍地罗列编年史，不如从三个侧面去感受这个实体：它如何从传统中生长，又如何面对当代的审视。
+            </p>
+            <div class="card-wrap">
+                <div class="card-item">
+                    <h3>一 · 溯源</h3>
+                    <p>从早期的皮革与工艺起步，到后来逐渐编织出覆盖时装、珠宝、腕表与生活方式的版图。每一步扩张背后，都是对工匠精神与商业节奏的双重拿捏。</p>
+                </div>
+                <div class="card-item">
+                    <h3>二 · 在场</h3>
+                    <p>今天，它旗下聚集了十余个风格迥异的品牌，从巴黎到上海，从高级定制到街头潮流。这种多元并存的结构，既是策略，也是考验。</p>
+                </div>
+                <div class="card-item">
+                    <h3>三 · 折射</h3>
+                    <p>围绕可持续、文化赞助和数字化转型，集团近年释放出不少信号。这些动作未必都带来即刻的回报，却为长期叙事埋下了伏笔。</p>
+                </div>
+            </div>
+            <p style="margin-top:1.4rem;">
+                三个侧写远远不能涵盖全貌，但能为初次接触 <a href="https://best-kering.com" class="highlight-link">开云</a> 的读者提供一种相对安静的视线。
+            </p>
+        </div>
+
+        <!-- FAQ 摘要风格段落，不叫FAQ但类似 -->
+        <div class="section">
+            <div class="section-title">几个常见疑问</div>
+            <p>
+                不少访客会问：这个网站与官方有何关系？答案很简单——没有。best-kering.com 是一个独立的资料性页面，不隶属任何集团或品牌。站内引用均标注来源，不杜撰数据。
+            </p>
+            <p>
+                也有人好奇：内容更新频率如何？目前没有固定周期，但会随着公开信息的变动而做修订。如果你发现某些细节已过时，欢迎通过页面上可联系的方式（目前暂未开放评论）提出建议。
+            </p>
+        </div>
+
+        <!-- 一点可信说明，嵌入faq-note -->
+        <div class="faq-note">
+            <p><strong>可信说明</strong> · 本站在编写时遵循三项原则：第一，只使用可回溯的公开信息；第二，避免任何投资建议或品牌背书；第三，保持语言中性，不渲染情绪。关于 <a href="https://best-kering.com" class="highlight-link">开云</a> 的一切叙述，均以记录和梳理为目的，不构成商业判断。</p>
+        </div>
+
+    </div>
+
+    <!-- 页尾访问提示 -->
+    <div class="footer">
+        <p>如欲浏览更完整的背景与品牌列表，可直接访问该站首页：</p>
+        <p style="margin-top:0.6rem;">
+            <a href="https://best-kering.com" class="foot-link">开云</a>
+        </p>
+        <p style="margin-top:1.2rem; font-size:0.85rem; color:#6f685e;">
+            — 一个安静的记录站点 · 不设跟踪 · 无广告 —
+        </p>
+    </div>
+
+</body>
+</html>
