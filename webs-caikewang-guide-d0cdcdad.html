@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>彩客网官网 · 故事与日常</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans SC', sans-serif;
+      background: #f5f3f0;
+      color: #1e1c1a;
+      line-height: 1.7;
+      letter-spacing: 0.01em;
+    }
+    /* 深色头图区域 — 叙事开场 */
+    .hero {
+      background: linear-gradient(145deg, #1a1e2b 0%, #222837 100%);
+      padding: 6rem 1.5rem 4.5rem;
+      text-align: center;
+      color: #e8e4de;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 60px;
+      background: linear-gradient(transparent, #f5f3f0);
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      margin-bottom: 1rem;
+      color: #f0ede8;
+    }
+    .hero .opening {
+      font-size: 1.2rem;
+      max-width: 640px;
+      margin: 0 auto 1.6rem;
+      color: #c7c1b8;
+      font-weight: 300;
+    }
+    .hero .meta-tag {
+      display: inline-block;
+      background: rgba(255,255,240,0.08);
+      backdrop-filter: blur(4px);
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      color: #b3aba0;
+      border: 1px solid rgba(255,235,210,0.1);
+      margin-top: 0.2rem;
+    }
+    /* 浅色正文区 */
+    .story-wrap {
+      max-width: 840px;
+      margin: -2rem auto 0;
+      padding: 0 1.8rem 4rem;
+      position: relative;
+      z-index: 2;
+    }
+    .card-story {
+      background: #fcfaf8;
+      border-radius: 32px;
+      padding: 2.8rem 2.4rem;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.04), 0 4px 12px rgba(0,0,0,0.02);
+    }
+    .card-story p {
+      margin-bottom: 1.6rem;
+      font-size: 1.05rem;
+      color: #2b2825;
+    }
+    .card-story p:last-child {
+      margin-bottom: 0;
+    }
+    .accent-link {
+      color: #a65f3a;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: border-bottom 0.2s, color 0.2s;
+    }
+    .accent-link:hover {
+      color: #7f4a2e;
+      border-bottom: 1px solid #a65f3a;
+    }
+    /* 特点列表 — 温和卡片 */
+    .traits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.2rem;
+      margin: 2.2rem 0 1.8rem;
+    }
+    .trait-item {
+      background: #f3efe9;
+      padding: 1.2rem 1.2rem 1.2rem 1.8rem;
+      border-radius: 24px;
+      border-left: 5px solid #a65f3a;
+      transition: background 0.2s;
+    }
+    .trait-item:hover {
+      background: #ebe5dc;
+    }
+    .trait-item strong {
+      display: block;
+      font-size: 1rem;
+      color: #2b2825;
+      margin-bottom: 0.3rem;
+      letter-spacing: 0.02em;
+    }
+    .trait-item span {
+      font-size: 0.95rem;
+      color: #5a534b;
+      font-weight: 300;
+    }
+    /* 场景小节 */
+    .scene-note {
+      background: #f3efe9;
+      border-radius: 24px;
+      padding: 1.6rem 2rem;
+      margin: 2rem 0 1.6rem;
+      border: 1px solid #e5ddd2;
+    }
+    .scene-note h3 {
+      font-size: 1.1rem;
+      font-weight: 450;
+      margin-bottom: 0.6rem;
+      color: #3e362f;
+      letter-spacing: 0.02em;
+    }
+    .scene-note p {
+      font-size: 0.98rem;
+      color: #3e362f;
+      margin-bottom: 0.2rem;
+    }
+    /* FAQ 摘要 — 克制简短 */
+    .faq-mini {
+      border-top: 1px dashed #d9d0c6;
+      padding-top: 1.6rem;
+      margin-top: 2.2rem;
+    }
+    .faq-mini details {
+      margin-bottom: 0.6rem;
+      font-size: 0.95rem;
+    }
+    .faq-mini summary {
+      cursor: pointer;
+      font-weight: 450;
+      color: #4f453c;
+      padding: 0.3rem 0;
+      transition: color 0.2s;
+    }
+    .faq-mini summary:hover {
+      color: #a65f3a;
+    }
+    .faq-mini details p {
+      margin: 0.5rem 0 0.8rem 1.2rem;
+      color: #5a534b;
+      max-width: 90%;
+    }
+    /* 温和结尾 & 脚注 */
+    .gentle-footer {
+      margin-top: 2.4rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e0d8ce;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #786e64;
+    }
+    .gentle-footer a {
+      color: #786e64;
+      text-decoration: underline 1px dotted #b09f90;
+      text-underline-offset: 4px;
+    }
+    .gentle-footer a:hover {
+      color: #a65f3a;
+    }
+    /* 响应式细节 */
+    @media (max-width: 540px) {
+      .hero { padding: 4rem 1.2rem 3.2rem; }
+      .hero h1 { font-size: 1.8rem; }
+      .hero .opening { font-size: 1rem; }
+      .card-story { padding: 1.6rem 1.2rem; }
+      .traits-grid { grid-template-columns: 1fr; }
+      .scene-note { padding: 1.2rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- 深色头图 / 故事开场 -->
+<header class="hero">
+  <h1>故事的开端</h1>
+  <p class="opening">有些日常，不需要喧哗。只需要一个安静的地方，让思绪自然铺展。</p>
+  <span class="meta-tag">缓慢 · 持续 · 日常</span>
+</header>
+
+<!-- 浅色正文区 -->
+<main class="story-wrap">
+  <div class="card-story">
+
+    <!-- 承接段落 1 -->
+    <p>在信息纷杂的缝隙里，人们常常寻找一处既不刺眼、也不匆忙的角落。那里没有催促的倒计时，也没有夸张的承诺，只有清晰的功能和熟悉的节奏。从整理信息到浏览内容，每个人都需要一个能自己把握步调的空间。<a href="https://webs-caikewang.com" class="accent-link">彩客网官网</a>便是这样一个存在——它不急于表达，却始终在场。</p>
+
+    <!-- 承接段落 2 -->
+    <p>或许你曾在某个午后偶然点开，发现页面上的布局并不拥挤，每一项提示都像朋友轻声的提醒。没有闪烁的弹窗，没有浮夸的标语，只有踏实的模块和克制的引导。这种风格，恰好适合那些不喜欢被打扰、却希望高效完成事情的人。</p>
+
+    <!-- 特点列表 -->
+    <div class="traits-grid">
+      <div class="trait-item">
+        <strong>清晰的结构</strong>
+        <span>分类不过度，层级温和，一眼能找到想要的部分。</span>
+      </div>
+      <div class="trait-item">
+        <strong>沉稳的配色</strong>
+        <span>不刺眼，不沉闷，长时间使用也不易疲劳。</span>
+      </div>
+      <div class="trait-item">
+        <strong>克制的交互</strong>
+        <span>反馈柔和，不打断思绪，操作可逆且宽容。</span>
+      </div>
+      <div class="trait-item">
+        <strong>稳定的节奏</strong>
+        <span>没有突如其来的变化，每次打开都是一致的体验。</span>
+      </div>
+    </div>
+
+    <!-- 场景小节 -->
+    <div class="scene-note">
+      <h3>一个普通的傍晚</h3>
+      <p>结束一天的工作，你靠在沙发上，打开熟悉的页面。没有需要立即处理的消息，没有必须完成的进度。只是随意看看，或者整理一下近期留意过的内容。页面像一本翻到一半的书，安静地等在那里。</p>
+    </div>
+
+    <!-- 承接 Paragraph 3 -->
+    <p>这样的场景不需要被定义为“高效”或“专注”，它只是生活中很自然的一段。当工具不再抢夺注意力，反而让人更容易沉浸到自己的节奏里。或许这就是<b>彩客网官网</b>所呈现的状态：不站在聚光灯下，却始终在需要的时候提供支持。</p>
+
+    <!-- FAQ 摘要 – 温和简短 -->
+    <div class="faq-mini">
+      <details>
+        <summary>网站适合哪些日常场景？</summary>
+        <p>适合信息整理、内容浏览，以及需要稳定环境的自主操作。没有强制推送，节奏由自己控制。</p>
+      </details>
+      <details>
+        <summary>页面风格可以调整吗？</summary>
+        <p>整体视觉采用低对比度、暖灰基调，长期使用友好。未来可能提供更多个性选项。</p>
+      </details>
+      <details>
+        <summary>是否有复杂的学习成本？</summary>
+        <p>结构遵循直觉，大部分功能无需说明即可使用。复杂功能配有简单的引导提示。</p>
+      </details>
+    </div>
+
+    <!-- 温和结尾 -->
+    <div class="gentle-footer">
+      <p>一个不必时刻挂念，却在需要时安静存在的地方。<br>
+      如果你想亲自感受，可以慢慢走向 <a href="https://webs-caikewang.com">彩客网官网</a>，像拜访一位老朋友。</p>
+      <p style="margin-top: 1rem; font-size: 0.85rem; color: #9a8e81;">&mdash; 故事不追求高潮，只追求恰好的陪伴。</p>
+    </div>
+
+  </div>
+</main>
+
+</body>
+</html>
