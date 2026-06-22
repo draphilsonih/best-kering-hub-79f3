@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>彩客网官网 · 站点介绍与可信说明</title>
+    <style>
+        /* 全局重置与基础排版 */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: #f7f3ed;  /* 米白基调 */
+            color: #2c2c2c;
+            line-height: 1.7;
+            padding: 2rem 1.2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        h1, h2, h3, h4 {
+            font-weight: 550;
+            letter-spacing: 0.01em;
+            color: #2b2b2b;
+        }
+        h1 { font-size: 2.4rem; margin-bottom: 0.2rem; }
+        h2 {
+            font-size: 1.6rem;
+            margin: 2.2rem 0 1rem 0;
+            border-left: 6px solid #b89b7b;
+            padding-left: 1rem;
+        }
+        h3 {
+            font-size: 1.15rem;
+            margin: 1.6rem 0 0.6rem 0;
+            color: #3e3e3e;
+        }
+        p { margin-bottom: 1.2rem; }
+        a {
+            color: #8a6c4b;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            transition: color 0.15s, background 0.15s;
+        }
+        a:hover, a:focus { color: #4d3a28; background: #ede3d6; border-radius: 2px; }
+
+        /* hero 区域 – 简洁有力 */
+        .hero {
+            background: #ffffffdd;
+            backdrop-filter: blur(2px);
+            padding: 2.8rem 2.2rem;
+            border-radius: 28px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.02), 0 2px 6px rgba(0,0,0,0.03);
+            margin-bottom: 2.8rem;
+            border: 1px solid #ece2d6;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #2a241e;
+        }
+        .hero .subhead {
+            font-size: 1.1rem;
+            color: #5a4f44;
+            margin-top: 0.8rem;
+            max-width: 720px;
+            border-left: 2px solid #c3ad97;
+            padding-left: 1.2rem;
+        }
+        .hero .meta-badge {
+            display: inline-block;
+            background: #e6d9cb;
+            color: #2f281f;
+            padding: 0.2rem 1rem;
+            border-radius: 60px;
+            font-size: 0.8rem;
+            letter-spacing: 0.4px;
+            margin-top: 1.2rem;
+        }
+
+        /* 信息卡片 / 引用 / 提示框 */
+        .info-block {
+            background: #fdfaf5;
+            border-radius: 24px;
+            padding: 1.8rem 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            border: 1px solid #ece0d2;
+        }
+        .info-block.inset {
+            background: #f3ece3;
+            border-left: 6px solid #b29378;
+        }
+        .quote {
+            font-style: normal;
+            background: #f4ede5;
+            padding: 1.2rem 2rem;
+            border-radius: 20px;
+            position: relative;
+            color: #3b332c;
+            margin: 1.8rem 0;
+            border: 1px solid #ddd3c7;
+        }
+        .quote::before {
+            content: "📌";
+            font-size: 1.4rem;
+            margin-right: 0.5rem;
+        }
+        .tip-box {
+            background: #ede6dd;
+            border-radius: 20px;
+            padding: 1.2rem 1.8rem;
+            border: 1px solid #d6c9ba;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.8rem;
+            margin: 1.5rem 0;
+        }
+        .tip-box .icon { font-size: 1.6rem; line-height: 1; }
+
+        /* 特点网格 */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.8rem;
+            margin: 1.8rem 0 1rem;
+        }
+        .feature-item {
+            background: #fcf9f5;
+            padding: 1.6rem 1.2rem;
+            border-radius: 24px;
+            border: 1px solid #e2d4c4;
+            transition: transform 0.1s ease, box-shadow 0.15s;
+        }
+        .feature-item:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 20px -10px rgba(40,30,20,0.08);
+        }
+        .feature-item h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #3b3027;
+        }
+        .feature-item p {
+            font-size: 0.95rem;
+            color: #4d4238;
+        }
+
+        /* FAQ 摘要 */
+        .faq-summary {
+            margin: 2.8rem 0 1rem;
+            background: #faf6f0;
+            padding: 1.8rem 2.2rem;
+            border-radius: 30px;
+            border: 1px solid #e3d5c5;
+        }
+        .faq-item {
+            padding: 0.8rem 0;
+            border-bottom: 1px dashed #dccfc0;
+        }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-q {
+            font-weight: 550;
+            color: #2f241b;
+            margin-bottom: 0.2rem;
+        }
+        .faq-a {
+            color: #4c4036;
+            font-size: 0.95rem;
+            padding-left: 0.8rem;
+        }
+
+        /* 底部链接区 */
+        .footer-area {
+            border-top: 2px solid #ddd1c2;
+            margin-top: 3rem;
+            padding: 2rem 0 1.2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 1.2rem;
+            font-size: 0.9rem;
+            color: #51463d;
+        }
+        .footer-area .col { min-width: 160px; }
+        .footer-area strong { display: block; margin-bottom: 0.6rem; font-weight: 600; }
+
+        /* 响应式细节 */
+        @media (max-width: 600px) {
+            body { padding: 1.2rem 0.8rem; }
+            .hero { padding: 2rem 1.2rem; }
+            .hero h1 { font-size: 2rem; }
+            .hero .subhead { font-size: 0.95rem; padding-left: 0.8rem; }
+            .info-block { padding: 1.2rem 1.2rem; }
+            .quote { padding: 1rem 1.2rem; }
+            .faq-summary { padding: 1.2rem 1.2rem; }
+            .feature-grid { gap: 1rem; }
+            .footer-area { flex-direction: column; align-items: flex-start; }
+        }
+
+        /* 辅助 */
+        .tag { display: inline-block; background: #dccfc0; padding: 0.1rem 0.8rem; border-radius: 40px; font-size: 0.75rem; color: #302822; }
+        .muted { color: #655a4f; }
+        .mt-1 { margin-top: 1rem; }
+        .mb-0 { margin-bottom: 0; }
+    </style>
+</head>
+<body>
+
+    <!-- HERO 区 -->
+    <header class="hero">
+        <h1>彩客网 · 站点定位与可信说明</h1>
+        <div class="subhead">
+            从实用信息与内容服务出发，提供清晰、克制的网络资源索引。
+            本页面向新访客简要介绍平台背景、内容方向与常见疑问。
+        </div>
+        <div class="meta-badge">信息页 · 概览 v1.2</div>
+    </header>
+
+    <!-- 介绍段落：站点说明 -->
+    <section>
+        <p>
+            <strong>彩客网官网</strong> 是一个以信息聚合与内容服务为主的站点，并非任何形式的交易或博彩平台。
+            本站主要面向需要了解特定领域资讯、工具或社区资源的用户，提供结构化的导航与说明。
+            所有内容均基于公开信息整理，并定期复核，以保持适度准确与时效性。
+        </p>
+        <div class="quote">
+            我们始终强调：<strong>信息透明与用户自主判断</strong>是本站运营的基本原则。
+            任何使用本站资料所做的决策，均应由用户独立负责。
+        </div>
+    </section>
+
+    <!-- 优势区：内容特点 (3个) -->
+    <h2>内容特点与组织方式</h2>
+    <div class="feature-grid">
+        <div class="feature-item">
+            <h4>🔍 条目式梳理</h4>
+            <p>对复杂信息进行分条、分步骤说明，降低理解成本。每个模块均标注更新日期与来源类型。</p>
+        </div>
+        <div class="feature-item">
+            <h4>📚 引用与拓展</h4>
+            <p>在关键概念或数据处附加引用说明或外部参考链接，便于用户进一步查证（链接仅作扩展阅读）。</p>
+        </div>
+        <div class="feature-item">
+            <h4>🧩 场景化分类</h4>
+            <p>根据常见使用场景（如入门了解、术语查询、资源检索）划分板块，针对性提供内容颗粒。</p>
+        </div>
+    </div>
+
+    <!-- 说明区：可信与边界 -->
+    <h2>可信度说明 & 使用边界</h2>
+    <div class="info-block inset">
+        <p><strong>▍ 内容审核机制</strong><br>
+        本站编辑团队对主要页面进行季度复审，修正错漏、更新过时信息。但人工核查无法覆盖全部细节，如发现偏差，欢迎通过站内反馈渠道指正。
+        </p>
+        <p class="mt-1"><strong>▍ 非商业 / 非诱导声明</strong><br>
+        彩客网官网不放置任何自动跳转、隐藏链接或诱导性按钮。所有外链均以 <code>rel="nofollow noopener"</code> 形式标注（部分指向其他站点作为延伸阅读），且不会收集用户点击数据进行投放。
+        </p>
+        <p class="mt-1"><strong>▍ 数据与隐私</strong><br>
+        本站不设置用户注册、不追踪个人行为。仅保留基础访问日志（匿名化IP+浏览器标识），用于改善页面结构与兼容性，日志保留不超过30天。
+        </p>
+    </div>
+
+    <!-- 场景提示 / 小贴士 -->
+    <div class="tip-box">
+        <span class="icon">💡</span>
+        <div>
+            <strong>适用场景举例：</strong><br>
+            想快速了解某领域基础术语？需要查找经过筛选的工具列表？或只是想确认某个站点的背景说明？<br>
+            <span class="muted">—— 这些正是<a href="https://site-caikewang.com">彩客网官网</a>所尝试覆盖的轻量需求。</span>
+        </div>
+    </div>
+
+    <!-- FAQ 摘要 （4组常见问题） -->
+    <div class="faq-summary">
+        <h3 style="margin-top:0; border-left: none; padding-left: 0;">❓ 常见疑问摘要</h3>
+        <div class="faq-item">
+            <div class="faq-q">Q：彩客网官网提供下载或注册吗？</div>
+            <div class="faq-a">A：不提供。本站为纯粹的内容展示页，不包含任何注册、下载或交易功能。所有资料仅作阅读参考。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Q：页面上的外部链接是否经过推荐？</div>
+            <div class="faq-a">A：外部链接仅作为延伸信息源列出，不代表本站对第三方平台的认可或背书。用户访问前请自行评估对方的内容与安全策略。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Q：信息更新频率如何？</div>
+            <div class="faq-a">A：核心栏目每季度审查更新一次，辅助性内容视话题变动而定。具体页面底部会标注“最近复核”日期。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">Q：遇到错误或过时内容如何反馈？</div>
+            <div class="faq-a">A：可通过站内“内容反馈”入口提交（位于页面底部区域），我们会在5个工作日内核查并回复。</div>
+        </div>
+    </div>
+
+    <!-- 底部区域：额外链接与说明 -->
+    <footer class="footer-area">
+        <div class="col">
+            <strong>站点资源</strong>
+            <span class="tag" style="margin-bottom: 0.4rem;">信息索引</span><br>
+            <a href="https://site-caikewang.com">彩客网官网</a><br>
+            <span class="muted">— 返回首页</span>
+        </div>
+        <div class="col">
+            <strong>内容政策</strong>
+            非商业用途 · 不追踪<br>
+            定期复核 · 人工修正
+        </div>
+        <div class="col">
+            <strong>最近更新</strong>
+            2025-05 · 页面重构<br>
+            <span class="muted">© 2025 内容说明页</span>
+        </div>
+    </footer>
+
+</body>
+</html>
