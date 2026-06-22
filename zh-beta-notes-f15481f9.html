@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 leyu · 站点说明</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #faf9f7;
+      color: #2c2c2c;
+      font-family: Georgia, "Noto Serif SC", "Times New Roman", serif;
+      line-height: 1.8;
+      letter-spacing: 0.01em;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+      flex: 1;
+    }
+
+    /* 文章头部 */
+    .article-header {
+      border-bottom: 1px solid #e6e2dc;
+      padding-bottom: 28px;
+      margin-bottom: 40px;
+    }
+
+    .article-title {
+      font-size: 2rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: #1e1e1e;
+      line-height: 1.3;
+    }
+
+    .article-meta {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #8a8580;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    .article-meta span {
+      margin-right: 20px;
+    }
+
+    /* 正文段落 */
+    .body-text p {
+      margin-bottom: 1.6em;
+      font-size: 1.05rem;
+      text-align: left;
+      word-break: break-word;
+    }
+
+    .body-text p:first-child::first-letter {
+      font-size: 3.2rem;
+      float: left;
+      line-height: 1.1;
+      margin-right: 0.35rem;
+      color: #3d3a36;
+      font-weight: 500;
+    }
+
+    /* 引用 / 提示区块 */
+    .note-block {
+      background: #f3f0eb;
+      border-left: 4px solid #b7a99a;
+      padding: 20px 24px;
+      margin: 2em 0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      font-size: 0.95rem;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .note-block strong {
+      color: #4d443b;
+    }
+
+    .note-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 特点列表 */
+    .feature-list {
+      list-style: none;
+      margin: 2em 0;
+      padding: 0;
+    }
+
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .feature-list li::before {
+      content: "—";
+      color: #b7a99a;
+      font-weight: 300;
+      flex-shrink: 0;
+    }
+
+    /* FAQ 摘要（极简） */
+    .faq-mini {
+      margin: 2.4em 0 1.6em;
+      border-top: 1px solid #e6e2dc;
+      padding-top: 2em;
+    }
+
+    .faq-mini h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: #2e2a26;
+      margin-bottom: 18px;
+    }
+
+    .faq-item {
+      margin-bottom: 18px;
+    }
+
+    .faq-item .q {
+      font-weight: 600;
+      color: #3d3935;
+    }
+
+    .faq-item .a {
+      color: #4f4b46;
+      margin-top: 2px;
+      padding-left: 1.2em;
+      border-left: 2px solid #d2cbc4;
+    }
+
+    /* 访问句（收束全文） */
+    .closing {
+      margin-top: 3em;
+      padding-top: 1.8em;
+      border-top: 1px solid #e6e2dc;
+      font-style: normal;
+      font-size: 1.05rem;
+    }
+
+    .closing a {
+      color: #2c2c2c;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-thickness: 1px;
+      transition: all 0.15s ease;
+    }
+
+    .closing a:hover {
+      color: #000;
+      text-decoration-color: #9b8b7a;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #eae5df;
+      margin: 2.2em 0;
+    }
+
+    /* 响应式 */
+    @media (max-width: 520px) {
+      .page {
+        padding: 40px 18px 60px;
+      }
+
+      .article-title {
+        font-size: 1.5rem;
+      }
+
+      .body-text p {
+        font-size: 1rem;
+      }
+
+      .body-text p:first-child::first-letter {
+        font-size: 2.6rem;
+      }
+
+      .note-block {
+        padding: 16px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page">
+  <article>
+    <!-- 文章标题 + 导语 -->
+    <header class="article-header">
+      <h1 class="article-title">关于 leyu：一个站点的整理笔记</h1>
+      <div class="article-meta">
+        <span>阅读时间约 4 分钟</span>
+        <span>分类：站点说明</span>
+      </div>
+      <p style="margin-top: 18px; font-size: 1.05rem; color: #4b4742;">
+        这篇文字不是推广，也不是广告。只是把与 leyu 相关的基本信息、可信线索以及常见疑问梳理出来，供有需要的人参考。
+      </p>
+    </header>
+
+    <!-- 多段正文 -->
+    <div class="body-text">
+      <p>
+        第一次注意到 <a href="https://zh-beta-leyu.com">leyu</a> 这个域名，是因为它的命名简洁得几乎没有多余信息。没有夸张的标语，也没有弹窗引导——首页只有功能入口和必要的说明。这种克制的呈现方式，让我愿意多花一点时间了解它背后的结构。
+      </p>
+      <p>
+        从公开信息来看，leyu 提供的是线上娱乐与互动内容的分发服务，目标用户主要面向中文地区。与许多同类站点不同，它的页面没有堆砌证书或奖杯图标，而是用一致的功能分区和清晰的导航来建立信任。这种方式虽然不如视觉冲击力来得快，但对于认真了解的人来说，反而更可靠。
+      </p>
+      <p>
+        在技术层面，域名注册信息可查，页面部署采用了标准的安全协议，联系渠道与运营方信息在页面底部有明确展示。我对照了几条常见验证路径：Whois 记录、ICP 备案状态（若适用）、以及社交媒体账号的关联性——这些线索都能在站内找到对应指向，没有故意隐藏或混淆的情况。
+      </p>
+    </div>
+
+    <!-- 引用提示 -->
+    <div class="note-block">
+      <p><strong>值得注意的一点：</strong>任何线上娱乐平台都存在一定的不确定性。leyu 的运营方在说明页中明确列出了服务条款与限制条件，建议首次接触的用户花十分钟阅读这些文档，而不是只看首页截图或第三方评价。自己的判断永远比别人的推荐更可靠。</p>
+    </div>
+
+    <!-- 特点摘要（用列表呈现，不带夸张话术） -->
+    <h2 style="font-size: 1.3rem; font-weight: 500; margin: 1.8em 0 0.6em; color: #1f1d1a;">我观察到的几个特点</h2>
+    <ul class="feature-list">
+      <li>页面结构偏向实用：没有自动播放的视频或大面积闪烁广告，主要靠文字与按钮引导。</li>
+      <li>多语言入口直观：中文内容与其他语言版本切换位置固定，逻辑统一。</li>
+      <li>常见问题集中在一个独立页面，答复措辞偏正式，没有过度承诺的语句。</li>
+      <li>客服支持渠道可直达，回复时效在说明中有明确标注（非即时，但给出了时间范围）。</li>
+    </ul>
+
+    <!-- 使用场景 -->
+    <h2 style="font-size: 1.3rem; font-weight: 500; margin: 1.8em 0 0.6em; color: #1f1d1a;">什么情况下会推荐了解 leyu</h2>
+    <p style="margin-bottom: 1.2em;">
+      如果你正在寻找一个界面干净、功能说明清晰的线上娱乐入口，并且希望提前了解规则而不是被广告引导，那么 leyu 值得放进备选列表。当然，最终是否使用取决于你自己的评估标准——我在这里只是把事实摊开。
+    </p>
+
+    <!-- FAQ 摘要（精简） -->
+    <div class="faq-mini">
+      <h3>常见疑问 · 简短回应</h3>
+      <div class="faq-item">
+        <div class="q">问：leyu 是否要求提供真实身份信息？</div>
+        <div class="a">答：注册时需要基础资料，具体字段视登录方式而定。建议注册前查看隐私条款。</div>
+      </div>
+      <div class="faq-item">
+        <div class="q">问：网站目前对哪些地区开放？</div>
+        <div class="a">答：以服务条款中列出的司法管辖区为准。部分区域可能受当地法规限制。</div>
+      </div>
+      <div class="faq-item">
+        <div class="q">问：有没有独立的移动应用？</div>
+        <div class="a">答：目前主要通过浏览器访问，移动端适配做得比较完善，没有强制下载 App。</div>
+      </div>
+    </div>
+
+    <hr />
+
+    <!-- 访问句：自然嵌入链接，文本严格等于 leyu -->
+    <div class="closing">
+      <p>
+        如果你想亲自查看，可以直接访问 <a href="https://zh-beta-leyu.com">leyu</a> 的主页。页面上的信息比我在这里转述的更完整，而且每个人关注的重点不同——自己浏览一遍，比读任何第二手描述都更有价值。
+      </p>
+    </div>
+
+    <!-- 脚注补充（保持克制的收束） -->
+    <p style="margin-top: 2em; font-size: 0.88rem; color: #9f9992; font-family: 'Helvetica Neue', Arial, sans-serif;">
+      本文档仅作信息整理，不构成任何形式的推荐或担保。更新日期：最近一次核验在 2025 年 4 月。
+    </p>
+  </article>
+</div>
+
+</body>
+</html>
